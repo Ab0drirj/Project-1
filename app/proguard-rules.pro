@@ -1,0 +1,2 @@
+-keep class com.volumemixer.** { *; }
+-keepclassmembers class com.volumemixer.** { *; }
